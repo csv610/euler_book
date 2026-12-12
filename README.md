@@ -110,16 +110,15 @@ The `euler` package implements algorithms from the book:
 ```python
 from euler import (
     euler_totient,           # Euler's totient function
-    primorial,               # Product of primes up to n
-    euler_acceleration,      # Series acceleration
-    catalan_constant,        # Catalan's G
-    euler_mascheroni,        # Euler-Mascheroni γ
+    euler_acceleration_alternating,  # Accelerate an alternating series
+    euler_mascheroni_gamma,  # Euler-Mascheroni constant γ
+    partition_function,     # Integer partition count
 )
 
 from euler.high_precision import (
     ScaledInt,               # Arbitrary precision integers
-    compute_pi_gauss_agm,    # AGM algorithm for π
-    compute_e_continued,     # Continued fraction for e
+    pi_gauss_agm,            # AGM algorithm for π
+    e_continued_fraction,    # Continued fraction for e
 )
 ```
 
@@ -143,8 +142,11 @@ No external Python dependencies required — the library is pure Python.
 ## Building
 
 ```bash
-# Build both PDFs
+# Build the reference book
 make pdf
+
+# Build the student guide
+make student-guide-pdf
 
 # Run all tests
 make test
